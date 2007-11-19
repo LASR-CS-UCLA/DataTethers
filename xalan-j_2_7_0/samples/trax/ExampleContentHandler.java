@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 /*
- * $Id: ExampleContentHandler.java,v 1.1 2007/11/19 22:02:23 fleming Exp $
+ * $Id: ExampleContentHandler.java,v 1.1.1.1 2007/11/19 22:02:23 fleming Exp $
  */
 import org.xml.sax.Attributes;
 import org.xml.sax.ContentHandler;

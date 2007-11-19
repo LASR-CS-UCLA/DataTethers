@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 /*
- * $Id: Trace.java,v 1.1 2007/11/19 22:02:23 fleming Exp $
+ * $Id: Trace.java,v 1.1.1.1 2007/11/19 22:02:23 fleming Exp $
  */
 import javax.xml.transform.Transformer;
 import javax.xml.transform.TransformerConfigurationException;

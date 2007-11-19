@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 /*
- * $Id: ExternalConnection.java,v 1.1 2007/11/19 22:02:23 fleming Exp $
+ * $Id: ExternalConnection.java,v 1.1.1.1 2007/11/19 22:02:23 fleming Exp $
  */
 // Imported TraX classes
 import javax.xml.transform.TransformerFactory;

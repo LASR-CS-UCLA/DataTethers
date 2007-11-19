@@ -23,7 +23,7 @@
  * (value of param1 in foo.xsl).
 
  *@author Paul Campbell seapwc@halcyon.com
- *@version $Id: jspSample.jsp,v 1.1 2007/11/19 22:02:23 fleming Exp $
+ *@version $Id: jspSample.jsp,v 1.1.1.1 2007/11/19 22:02:23 fleming Exp $
  */
  
 
